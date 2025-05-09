@@ -2,82 +2,86 @@
 
 ## Overview
 
-The Command System is the core component responsible for generating, validating, and managing Minecraft commands. It provides a robust framework for creating complex commands while ensuring they are valid for the target Minecraft version.
+The Command System is the core component responsible for generating, validating, and managing Minecraft commands. It provides a robust framework for creating complex commands while ensuring compatibility with the target Minecraft version.
 
 ## Components
 
 ### Command Parser
-- Parses user input into command structures
-- Validates syntax against Minecraft version
-- Handles command arguments and parameters
-- Supports command templates
+- Parses user input into structured commands
+- Validates syntax based on Minecraft version
+- Handles arguments and parameters
+- Supports predefined command templates
 
 ### Validation Engine
-- Validates commands against Minecraft version
+- Ensures commands are valid for the selected Minecraft version
 - Checks parameter types and ranges
 - Verifies NBT data structure
-- Provides real-time feedback
+- Provides real-time feedback for errors
 
 ### NBT Data Handler
 - Manages NBT (Named Binary Tag) data
-- Provides NBT templates for common items
-- Validates NBT structure
-- Handles complex NBT operations
+- Provides templates for common NBT structures
+- Validates NBT syntax and structure
+- Handles advanced NBT operations
 
 ### Command Builder
-- Constructs commands from components
-- Manages command parameters
-- Handles command variants
-- Supports command chaining
+- Constructs commands from individual components
+- Manages parameters and variants
+- Supports chaining of multiple commands
+- Ensures proper formatting and validation
 
 ### Template Engine
-- Provides command templates
-- Manages template variables
-- Supports template customization
-- Handles template validation
+- Provides customizable command templates
+- Manages template variables and placeholders
+- Validates templates for correctness
+- Supports advanced template customization
 
 ## Usage Examples
 
 ### Basic Command Generation
-```java
-CommandBuilder builder = new CommandBuilder();
-builder.setType(CommandType.GIVE)
-       .setTarget("@p")
-       .setItem("diamond_sword")
-       .setCount(1);
-String command = builder.build();
+```python
+from command_builder import CommandBuilder
+
+builder = CommandBuilder()
+builder.set_type("give")
+builder.set_target("@p")
+builder.set_item("diamond_sword")
+builder.set_count(1)
+command = builder.build()
 ```
 
 ### NBT Data Handling
-```java
-NBTBuilder nbt = new NBTBuilder();
-nbt.setEnchantment("sharpness", 5)
-   .setUnbreakable(true)
-   .setCustomName("Legendary Sword");
+```python
+from nbt_builder import NBTBuilder
+
+nbt = NBTBuilder()
+nbt.set_enchantment("sharpness", 5)
+nbt.set_unbreakable(True)
+nbt.set_custom_name("Legendary Sword")
 ```
 
 ## Integration Points
 
-- [[Item-System-Overview]] - Item data integration
-- [[UI-System-Overview]] - User interface integration
-- [[API-Documentation]] - External API usage
+- [[Item-System-Overview]] - Integrates item data into commands
+- [[UI-System-Overview]] - Provides a user-friendly interface for command creation
+- [[API-Documentation]] - Details external API usage
 
 ## Best Practices
 
 1. **Command Validation**
-   - Always validate before generation
-   - Check version compatibility
-   - Verify parameter ranges
+   - Always validate commands before generation
+   - Check compatibility with the selected Minecraft version
+   - Verify parameter ranges and types
 
 2. **NBT Data**
-   - Use templates when possible
-   - Validate NBT structure
-   - Handle complex NBT carefully
+   - Use predefined templates for common structures
+   - Validate NBT syntax and structure
+   - Handle complex NBT data carefully
 
 3. **Performance**
-   - Cache common commands
-   - Optimize validation
-   - Use efficient data structures
+   - Cache frequently used commands
+   - Optimize validation processes
+   - Use efficient data structures for large datasets
 
 ## Related Documentation
 

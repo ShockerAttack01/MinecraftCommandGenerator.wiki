@@ -7,24 +7,19 @@ The Minecraft Command Generator is built using a modular architecture with these
 ### Core Components
 
 1. **Command System**
-   - Command Parser
-   - Validation Engine
-   - NBT Data Handler
-   - Command Builder
-   - Template Engine
+   - Parses and validates commands
+   - Handles NBT data and templates
+   - Builds and manages command structures
 
 2. **Item System**
-   - Item Database
-   - Search Engine
-   - Property Manager
-   - NBT Templates
-   - Category Manager
+   - Maintains an item database
+   - Provides search and filtering capabilities
+   - Manages item properties and NBT templates
 
 3. **User Interface**
-   - Tkinter-based UI
-   - Custom Widget Library
-   - Event System
-   - Theme Engine
+   - Built with Tkinter and CustomTkinter
+   - Provides a responsive and interactive UI
+   - Manages themes and event handling
 
 ## Data Flow
 
@@ -52,39 +47,36 @@ graph TD
 ### Command System
 - Handles command syntax and structure
 - Validates against Minecraft versions
-- Manages command templates
-- Processes NBT data
+- Manages command templates and NBT data
 
 ### Item System
-- Maintains item database
-- Provides search functionality
-- Manages item properties
-- Handles NBT templates
+- Maintains a comprehensive item database
+- Provides advanced search and filtering
+- Manages item properties and metadata
 
 ### UI System
-- Manages user interactions
-- Handles state management
-- Provides widget library
-- Implements themes
+- Manages user interactions and state
+- Provides reusable widgets and themes
+- Implements event-driven updates
 
 ## Development Guidelines
 
 1. **Code Organization**
-   - Follow module boundaries
-   - Use Python type hints
-   - Maintain clean interfaces
+   - Follow modular design principles
+   - Use Python type hints for clarity
+   - Maintain clean and consistent interfaces
 
 2. **Testing Requirements**
-   - Unit tests for core logic
-   - Integration tests for modules
-   - UI component tests
-   - End-to-end testing
+   - Write unit tests for core logic
+   - Perform integration tests for modules
+   - Test UI components thoroughly
+   - Conduct end-to-end testing
 
 3. **Performance Considerations**
-   - Optimize search operations
-   - Cache common commands
+   - Optimize search and validation operations
+   - Cache frequently used data
    - Use efficient data structures
-   - Implement lazy loading
+   - Implement lazy loading for large datasets
 
 ## Usage Examples
 

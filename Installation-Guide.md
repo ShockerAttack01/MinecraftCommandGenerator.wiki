@@ -4,7 +4,7 @@
 - **Operating System**: Windows 10/11, macOS 10.15+ (WIP), or Linux (WIP)
 - **Memory**: 4GB RAM minimum (8GB recommended for better performance)
 - **Processor**: Dual-core CPU or better
-- **Python Version**: Python 3.7+
+- **Python Version**: Python 3.7+ (ensure it is added to your PATH during installation)
 - **Disk Space**: At least 500MB of free space for installation
 - **Internet Connection**: Required for downloading updates and dependencies (future feature)
 
@@ -23,8 +23,13 @@
 ### 2. Install Dependencies
 1. Install Python 3.7+ if not already installed:
    - [Download Python](https://www.python.org/downloads/).
+   - During installation, ensure the "Add Python to PATH" option is checked.
    - Follow the installation instructions for your operating system.
 2. Verify the Python installation by running `python --version` (or `python3 --version` on some systems) in a terminal.
+3. Install required Python packages:
+   ```bash
+   pip install -r requirements.txt
+   ```
 
 ### 3. First Launch
 #### Using the Precompiled Application (WIP)
@@ -37,7 +42,7 @@
 #### Running from Source Code
 1. Open a terminal in the extracted folder.
 2. Run the following command:
-   ```
+   ```bash
    python minecraft_command_generator.py
    ```
 
@@ -52,5 +57,6 @@ If you encounter issues during installation, check the following:
 1. Ensure Python is installed and the version is correct.
 2. Verify that your antivirus software is not blocking the application.
 3. Confirm you have sufficient permissions in the installation directory.
+4. Ensure all dependencies are installed using `pip install -r requirements.txt`.
 
 For more help, see the [[Troubleshooting]] guide or [report an issue](https://github.com/ShockerAttack01/MinecraftCommandGenerator/issues).

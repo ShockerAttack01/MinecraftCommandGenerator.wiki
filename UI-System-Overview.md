@@ -2,53 +2,46 @@
 
 ## Overview
 
-The UI System provides a modern, responsive interface for the Minecraft Command Generator. Built with Tkinter and CustomTkinter, it offers a seamless user experience for creating and managing Minecraft commands.
+The UI System provides a modern, responsive interface for the Minecraft Command Generator. Built with Tkinter and CustomTkinter, it ensures a seamless user experience for creating and managing Minecraft commands.
 
 ## Components
 
 ### Widget Library
-- Reusable UI widgets
-- CustomTkinter integration
-- Custom widget system
-- Theme support
+- Reusable and customizable UI widgets
+- Integration with CustomTkinter for enhanced visuals
+- Support for themes and responsive design
 
 ### State Management
-- Event-driven state
-- Command updates
-- Search state
-- UI state management
+- Event-driven state updates
+- Synchronization of command parameters and UI
+- Management of search and UI states
 
 ### Event System
-- Event handling
-- User interactions
-- Command updates
-- Search events
+- Handles user interactions and events
+- Updates commands dynamically
+- Manages search and validation events
 
 ### Theme Engine
-- Theme customization
-- Dark/Light modes
-- Custom styling
-- Responsive design
+- Customizable themes with Dark/Light modes
+- Support for custom styling
+- Ensures a consistent and responsive design
 
 ## Key Features
 
 ### Command Builder Interface
-- Dynamic form generation
-- Real-time validation
-- Parameter management
-- Command preview
+- Dynamically generates forms based on command type
+- Provides real-time validation for parameters
+- Displays a live command preview
 
 ### Item Search Interface
-- Advanced search
-- Category filtering
-- Quick selection
-- History management
+- Advanced search with real-time suggestions
+- Category filtering for quick navigation
+- History management for frequently used items
 
 ### Command Output
-- Syntax highlighting
-- Copy functionality
-- Command history
-- Export options
+- Syntax highlighting for generated commands
+- Copy-to-clipboard functionality
+- Command history and export options
 
 ## Usage Examples
 
@@ -108,29 +101,29 @@ custom_theme = {
 
 ## Integration Points
 
-- [[Command-System-Overview]] - Command generation integration
-- [[Item-System-Overview]] - Item search integration
-- [[API-Documentation]] - External API usage
+- [[Command-System-Overview]] - Integrates with the command generation system
+- [[Item-System-Overview]] - Provides item search and selection
+- [[API-Documentation]] - Details external API usage
 
 ## Best Practices
 
 1. **Widget Design**
-   - Follow Tkinter guidelines
-   - Implement responsive design
-   - Use proper type hints
-   - Maintain widget hierarchy
+   - Follow Tkinter and CustomTkinter guidelines
+   - Implement responsive layouts
+   - Use type hints for better maintainability
+   - Maintain a clear widget hierarchy
 
 2. **State Management**
-   - Use event-driven updates
-   - Implement proper callbacks
-   - Handle async operations
-   - Maintain state consistency
+   - Use event-driven updates for better performance
+   - Implement proper callbacks for user interactions
+   - Handle asynchronous operations carefully
+   - Ensure state consistency across components
 
 3. **Performance**
-   - Implement lazy loading
-   - Optimize updates
-   - Use efficient data structures
-   - Handle large datasets
+   - Optimize rendering for large datasets
+   - Use lazy loading where applicable
+   - Minimize unnecessary UI updates
+   - Cache frequently used components
 
 ## Related Documentation
 

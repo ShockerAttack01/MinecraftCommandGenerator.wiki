@@ -7,34 +7,34 @@ The Item System manages all aspects of Minecraft items, including their properti
 ## Components
 
 ### Item Database
-- Maintains complete item registry
-- Stores item properties and metadata
-- Manages item categories
-- Handles version-specific items
+- Maintains a complete item registry.
+- Stores item properties, metadata, and version-specific details.
+- Organizes items into categories for easier navigation.
+- Ensures compatibility with different Minecraft versions.
 
 ### Search Engine
-- Provides fast item search
-- Supports fuzzy matching
-- Handles category filtering
-- Manages search history
+- Provides fast and accurate item search.
+- Supports fuzzy matching for partial queries.
+- Allows filtering by categories and Minecraft versions.
+- Maintains a history of recent searches for quick access.
 
 ### Property Manager
-- Manages item attributes
-- Handles item variants
-- Controls item states
-- Manages item metadata
+- Manages item attributes such as durability, enchantments, and states.
+- Handles item variants (e.g., dyed leather armor, potions).
+- Controls metadata for custom items.
+- Ensures proper validation of item properties.
 
 ### NBT Templates
-- Provides common NBT structures
-- Manages enchantment data
-- Handles custom item properties
-- Supports complex NBT operations
+- Provides predefined NBT structures for common use cases.
+- Manages enchantment data and custom item properties.
+- Supports advanced NBT operations, including nested structures.
+- Ensures NBT data is validated and compatible with Minecraft syntax.
 
 ### Category Manager
-- Organizes items by type
-- Manages category hierarchy
-- Handles custom categories
-- Supports category filtering
+- Organizes items into logical categories (e.g., tools, weapons, blocks).
+- Supports custom category creation for specific workflows.
+- Handles hierarchical category structures.
+- Enables category-based filtering in the search engine.
 
 ## Usage Examples
 
@@ -47,6 +47,7 @@ search.set_query("diamond")
 search.set_category("tools")
 search.set_version("1.19")
 results = search.execute()
+print(results)  # Output: ["diamond_pickaxe", "diamond_axe", "diamond_shovel"]
 ```
 
 ### NBT Template Usage
@@ -57,37 +58,44 @@ template = NBTTemplate.get_template("enchanted_sword")
 template.set_enchantment("sharpness", 5)
 template.set_custom_name("Legendary Sword")
 nbt = template.build()
+print(nbt)  # Output: {Enchantments:[{id:"sharpness",lvl:5}],display:{Name:"Legendary Sword"}}
+```
+
+### Adding Custom Categories
+```python
+from category_manager import CategoryManager
+
+categories = CategoryManager()
+categories.add_custom_category("Custom Tools", ["custom_pickaxe", "custom_shovel"])
+categories.save()
 ```
 
 ## Integration Points
 
-- [[Command-System-Overview]] - Command generation integration
-- [[UI-System-Overview]] - Search interface integration
-- [[API-Documentation]] - External API usage
+- [[Command-System-Overview]] - Integrates item data into command generation.
+- [[UI-System-Overview]] - Provides a user-friendly interface for item search and selection.
+- [[API-Documentation]] - Details external API usage for item-related operations.
 
 ## Best Practices
 
 1. **Search Optimization**
-   - Use efficient indexing
-   - Implement caching
-   - Optimize search algorithms
-   - Handle large datasets
+   - Use efficient indexing for faster searches.
+   - Implement caching for frequently used queries.
+   - Optimize search algorithms for large datasets.
 
 2. **NBT Management**
-   - Use templates when possible
-   - Validate NBT structure
-   - Handle version differences
-   - Cache common templates
+   - Use predefined templates for common NBT structures.
+   - Validate NBT data before applying it to commands.
+   - Handle version-specific differences in NBT syntax.
 
 3. **Performance**
-   - Optimize search operations
-   - Cache frequent queries
-   - Use efficient data structures
-   - Implement lazy loading
+   - Cache frequently accessed items and categories.
+   - Use lazy loading for large item datasets.
+   - Optimize memory usage for better performance.
 
 ## Related Documentation
 
 - [[Item-Search-Guide]]
 - [[Item-Properties]]
 - [[NBT-Data-Guide]]
-- [[Item-Categories]] 
+- [[Item-Categories]]
