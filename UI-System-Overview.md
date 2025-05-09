@@ -2,21 +2,21 @@
 
 ## Overview
 
-The UI System provides a modern, responsive interface for the Minecraft Command Generator. Built with React and Material-UI, it offers a seamless user experience for creating and managing Minecraft commands.
+The UI System provides a modern, responsive interface for the Minecraft Command Generator. Built with Tkinter and CustomTkinter, it offers a seamless user experience for creating and managing Minecraft commands.
 
 ## Components
 
-### Component Library
-- Reusable UI components
-- Material-UI integration
-- Custom component system
+### Widget Library
+- Reusable UI widgets
+- CustomTkinter integration
+- Custom widget system
 - Theme support
 
 ### State Management
-- Redux store setup
-- Action creators
-- Reducers
-- Middleware
+- Event-driven state
+- Command updates
+- Search state
+- UI state management
 
 ### Event System
 - Event handling
@@ -52,35 +52,58 @@ The UI System provides a modern, responsive interface for the Minecraft Command 
 
 ## Usage Examples
 
-### Component Creation
-```typescript
-const CommandBuilder: React.FC = () => {
-  const [command, setCommand] = useState<Command>();
-  const [parameters, setParameters] = useState<Parameters>();
+### Widget Creation
+```python
+import customtkinter as ctk
 
-  return (
-    <CommandBuilderContainer>
-      <ParameterForm parameters={parameters} onChange={setParameters} />
-      <CommandPreview command={command} />
-      <ActionButtons onGenerate={handleGenerate} />
-    </CommandBuilderContainer>
-  );
-};
+class CommandBuilder(ctk.CTkFrame):
+    def __init__(self, master, **kwargs):
+        super().__init__(master, **kwargs)
+        
+        self.command_var = ctk.StringVar()
+        self.parameters = {}
+        
+        self.setup_ui()
+    
+    def setup_ui(self):
+        # Parameter form
+        self.param_form = ParameterForm(self)
+        self.param_form.pack(fill="x", padx=10, pady=5)
+        
+        # Command preview
+        self.preview = CommandPreview(self)
+        self.preview.pack(fill="x", padx=10, pady=5)
+        
+        # Action buttons
+        self.actions = ActionButtons(self)
+        self.actions.pack(fill="x", padx=10, pady=5)
 ```
 
 ### Theme Implementation
-```typescript
-const theme = createTheme({
-  palette: {
-    mode: 'dark',
-    primary: {
-      main: '#2196f3',
-    },
-    secondary: {
-      main: '#f50057',
-    },
-  },
-});
+```python
+import customtkinter as ctk
+
+# Set appearance mode
+ctk.set_appearance_mode("dark")
+
+# Set default color theme
+ctk.set_default_color_theme("blue")
+
+# Create custom theme
+custom_theme = {
+    "color": {
+        "button": ["#3B8ED0", "#1F6AA5"],
+        "checkbox": ["#3B8ED0", "#1F6AA5"],
+        "entry": ["#2CC985", "#2FA572"],
+        "frame_border": ["#3B8ED0", "#1F6AA5"],
+        "frame_low": ["#3B8ED0", "#1F6AA5"],
+        "frame_high": ["#3B8ED0", "#1F6AA5"],
+        "hover": ["#325882", "#14375E"],
+        "text": ["#FFFFFF", "#FFFFFF"],
+        "text_button": ["#FFFFFF", "#FFFFFF"],
+        "progress": ["#3B8ED0", "#1F6AA5"]
+    }
+}
 ```
 
 ## Integration Points
@@ -91,22 +114,22 @@ const theme = createTheme({
 
 ## Best Practices
 
-1. **Component Design**
-   - Follow Material-UI guidelines
+1. **Widget Design**
+   - Follow Tkinter guidelines
    - Implement responsive design
-   - Use proper TypeScript types
-   - Maintain component hierarchy
+   - Use proper type hints
+   - Maintain widget hierarchy
 
 2. **State Management**
-   - Use Redux for global state
-   - Implement proper actions
+   - Use event-driven updates
+   - Implement proper callbacks
    - Handle async operations
    - Maintain state consistency
 
 3. **Performance**
    - Implement lazy loading
-   - Optimize re-renders
-   - Use proper memoization
+   - Optimize updates
+   - Use efficient data structures
    - Handle large datasets
 
 ## Related Documentation

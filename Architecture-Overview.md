@@ -21,9 +21,8 @@ The Minecraft Command Generator is built using a modular architecture with these
    - Category Manager
 
 3. **User Interface**
-   - React-based UI
-   - Component Library
-   - State Management
+   - Tkinter-based UI
+   - Custom Widget Library
    - Event System
    - Theme Engine
 
@@ -42,11 +41,11 @@ graph TD
 
 ## Key Technologies
 
-- **Frontend**: React, TypeScript, Material-UI
-- **Core Logic**: Java
-- **Data Storage**: SQLite, JSON
-- **Build System**: Maven
-- **Testing**: JUnit, Jest
+- **Frontend**: Tkinter, CustomTkinter
+- **Core Logic**: Python 3.x
+- **Data Storage**: JSON, SQLite
+- **Build System**: pip, requirements.txt
+- **Testing**: pytest
 
 ## Module Details
 
@@ -65,14 +64,14 @@ graph TD
 ### UI System
 - Manages user interactions
 - Handles state management
-- Provides component library
+- Provides widget library
 - Implements themes
 
 ## Development Guidelines
 
 1. **Code Organization**
    - Follow module boundaries
-   - Use dependency injection
+   - Use Python type hints
    - Maintain clean interfaces
 
 2. **Testing Requirements**
@@ -84,12 +83,36 @@ graph TD
 3. **Performance Considerations**
    - Optimize search operations
    - Cache common commands
-   - Lazy load components
-   - Minimize re-renders
+   - Use efficient data structures
+   - Implement lazy loading
+
+## Usage Examples
+
+### Basic Command Generation
+```python
+from command_builder import CommandBuilder
+
+builder = CommandBuilder()
+builder.set_type("give")
+builder.set_target("@p")
+builder.set_item("diamond_sword")
+builder.set_count(1)
+command = builder.build()
+```
+
+### NBT Data Handling
+```python
+from nbt_builder import NBTBuilder
+
+nbt = NBTBuilder()
+nbt.set_enchantment("sharpness", 5)
+nbt.set_unbreakable(True)
+nbt.set_custom_name("Legendary Sword")
+```
 
 ## Further Reading
 
-- [[Development Setup]]
-- [[API Documentation]]
-- [[Testing Guide]]
-- [[Contributing Guide]] 
+- [[Development-Setup]]
+- [[API-Documentation]]
+- [[Testing-Guide]]
+- [[Contributing-Guide]] 
