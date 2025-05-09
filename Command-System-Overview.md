@@ -24,21 +24,21 @@ The Command System is the core component responsible for generating, validating,
 - Validates NBT syntax and structure
 - Handles advanced NBT operations
 
-### Command Builder
+### Command Builder (Possible Feature)
 - Constructs commands from individual components
 - Manages parameters and variants
 - Supports chaining of multiple commands
 - Ensures proper formatting and validation
 
-### Template Engine
+### Template Engine (Possible Feature)
 - Provides customizable command templates
 - Manages template variables and placeholders
 - Validates templates for correctness
 - Supports advanced template customization
 
-## Usage Examples
+## Usage Examples (Possible Feature)
 
-### Basic Command Generation
+### Basic Command Generation (Possible Feature)
 ```python
 from command_builder import CommandBuilder
 
@@ -50,7 +50,7 @@ builder.set_count(1)
 command = builder.build()
 ```
 
-### NBT Data Handling
+### NBT Data Handling (Possible Feature)
 ```python
 from nbt_builder import NBTBuilder
 
