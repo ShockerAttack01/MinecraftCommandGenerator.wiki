@@ -1,68 +1,48 @@
-# Minecraft Command Generator
+# Minecraft Command Generator Documentation
 
-Welcome to the Minecraft Command Generator! This tool helps you create and validate Minecraft commands with a user-friendly interface.
+Welcome to the Minecraft Command Generator documentation! This tool helps you create and validate Minecraft commands with a user-friendly interface.
 
-> **Note:** This wiki is automatically updated from the `docs/wiki` directory in the main repository. Any changes to the documentation should be made there.
+## Getting Started 🚀
+- [[Installation Guide]] - Setting up the tool
+- [[Quick Start Guide]] - Your first commands
+- [[Basic Concepts]] - Essential concepts
+- [[Troubleshooting]] - Common issues and solutions
 
-## Quick Start
+## User Documentation 📚
+### Command System
+- [[Command System Overview]] - Understanding the command system
+- [[Command Types]] - Available command categories
+- [[Command Parameters]] - Working with parameters
+- [[Advanced Commands]] - Complex command generation
 
-1. [[Getting Started|Installation and basic setup]]
-2. [[Basic Usage|Creating your first command]]
-3. [[Item Search Guide|Finding and using items]]
-4. [[Command Types|Available commands]]
+### Item System
+- [[Item Search Guide]] - Finding and managing items
+- [[Item Properties]] - Understanding item attributes
+- [[NBT Data Guide]] - Working with NBT tags
 
-## Features
+### Interface Guide
+- [[Interface Overview]] - Understanding the UI
+- [[Interface Features]] - Detailed feature guide
+- [[Customization]] - Personalizing your experience
 
-### Command Generation
-- Create valid Minecraft commands
-- Real-time validation
-- Parameter suggestions
-- Command feedback
+## Developer Documentation 💻
+- [[Architecture Overview]] - System design and structure
+- [[Development Setup]] - Setting up the development environment
+- [[Contributing Guide]] - How to contribute
+- [[API Documentation]] - Internal APIs and interfaces
+- [[Testing Guide]] - Writing and running tests
 
-### Item Management
-- Category-based item search
-- Real-time suggestions
-- Item validation
-- NBT data support
+## Community & Support 🤝
+- [[FAQ]] - Frequently asked questions
+- [Report Issues](https://github.com/ShockerAttack01/MinecraftCommandGenerator/issues)
+- [Discord Community](https://discord.gg/your-invite-link)
+- [[Contributing Guidelines]]
 
-### User Interface
-- Modern, intuitive design
-- Real-time updates
-- Clear feedback
-- Error prevention
+## Project Info ℹ️
+- [[Changelog]] - Version history
+- [[Roadmap]] - Future plans
+- [[License]] - License information
+- [[Credits]] - Contributors and acknowledgments
 
-## Documentation
-
-### User Guides
-- [[Getting Started]] - Installation and setup
-- [[Basic Usage]] - Creating commands
-- [[Item Search Guide]] - Finding items
-- [[Command Types]] - Available commands
-- [[Troubleshooting]] - Common issues
-
-### Technical Documentation
-- [[Command System Overview]] - System architecture
-- [[UI Components]] - Interface details
-- [[Item Search System]] - Search functionality
-- [[Command Generation]] - Command creation
-- [[Development Guide]] - Contributing
-
-## Support
-
-### Getting Help
-- Check the [[Troubleshooting]] guide
-- Visit our [GitHub Issues](https://github.com/ShockerAttack01/MinecraftCommandGenerator/issues)
-- Join our [Discord Community](https://discord.gg/your-invite-link)
-
-### Contributing
-We welcome contributions! Please see our [[Contributing Guidelines]] for more information.
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](https://github.com/ShockerAttack01/MinecraftCommandGenerator/blob/main/LICENSE) file for details.
-
-## Latest Updates
-- Added automatic wiki updates
-- Improved documentation structure
-- Enhanced search functionality
-- Added technical documentation 
+---
+[GitHub Repository](https://github.com/ShockerAttack01/MinecraftCommandGenerator) | [Latest Release](https://github.com/ShockerAttack01/MinecraftCommandGenerator/releases/latest) 
