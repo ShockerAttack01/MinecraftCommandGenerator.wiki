@@ -27,9 +27,9 @@
    python setup.py
    ```
    This script will:
-   - Create a virtual environment.
-   - Install all required dependencies.
-   - Verify the installation.
+   - Upgrade `pip`, `setuptools`, and `wheel`.
+   - Install all required dependencies from `requirements.txt`.
+   - Exit with an error message if any step fails.
 
 #### Option 2: Manual Installation
 1. Install Python 3.7+ if not already installed:
@@ -37,7 +37,11 @@
    - During installation, ensure the "Add Python to PATH" option is checked.
    - Follow the installation instructions for your operating system.
 2. Verify the Python installation by running `python --version` (or `python3 --version` on some systems) in a terminal.
-3. Install required Python packages:
+3. Upgrade `pip`, `setuptools`, and `wheel`:
+   ```bash
+   pip install --upgrade pip setuptools wheel
+   ```
+4. Install required Python packages:
    ```bash
    pip install -r requirements.txt
    ```
@@ -68,7 +72,7 @@ If you encounter issues during installation, check the following:
 1. Ensure Python is installed and the version is correct.
 2. Verify that your antivirus software is not blocking the application.
 3. Confirm you have sufficient permissions in the installation directory.
-4. Ensure all dependencies are installed using `pip install -r requirements.txt` or the setup script.
+4. Ensure all dependencies are installed using `python setup.py` or `pip install -r requirements.txt`.
 
 For more help, see the [[Troubleshooting]] guide or [report an issue](https://github.com/ShockerAttack01/MinecraftCommandGenerator/issues).
 
