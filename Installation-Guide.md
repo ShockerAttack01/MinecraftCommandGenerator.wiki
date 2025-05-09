@@ -21,6 +21,17 @@
 3. Extract the ZIP file to your preferred location.
 
 ### 2. Install Dependencies
+#### Option 1: Use the Setup Script (Recommended)
+1. Run the provided Python setup script:
+   ```bash
+   python setup.py
+   ```
+   This script will:
+   - Create a virtual environment.
+   - Install all required dependencies.
+   - Verify the installation.
+
+#### Option 2: Manual Installation
 1. Install Python 3.7+ if not already installed:
    - [Download Python](https://www.python.org/downloads/).
    - During installation, ensure the "Add Python to PATH" option is checked.
@@ -57,6 +68,7 @@ If you encounter issues during installation, check the following:
 1. Ensure Python is installed and the version is correct.
 2. Verify that your antivirus software is not blocking the application.
 3. Confirm you have sufficient permissions in the installation directory.
-4. Ensure all dependencies are installed using `pip install -r requirements.txt`.
+4. Ensure all dependencies are installed using `pip install -r requirements.txt` or the setup script.
 
 For more help, see the [[Troubleshooting]] guide or [report an issue](https://github.com/ShockerAttack01/MinecraftCommandGenerator/issues).
+
