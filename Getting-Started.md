@@ -40,7 +40,7 @@ pip install -r requirements.txt
 
 ### 1. Start the Application
 ```bash
-python main.py
+python minecraftcommandgenerator.py
 ```
 
 ### 2. Explore the Interface
